@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: CosmosDB Testcontainers
+  cloud:
+    azure:
+      cosmos:
+        endpoint: placeholder-will-be-set-at-runtime
+        key: placeholder-will-be-set-at-runtime
+        database: placeholder-will-be-set-at-runtime

@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: CosmosDB Testcontainers
+  cloud:
+    azure:
+      cosmos:
+        endpoint: tbd
+        key: tbd
+        database: tbd
